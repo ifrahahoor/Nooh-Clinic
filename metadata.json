@@ -1,0 +1,6 @@
+{
+  "name": "Dr Nooh Clinic Lahore",
+  "description": "Complete Family Healthcare in Hunza Block, Allama Iqbal Town, Lahore. General OPD, Family Medicine, Child Health, Women's Health, Vaccinations, BP & Diabetes care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
